@@ -4,17 +4,6 @@
 
 <ul><li>
 <details>
-<summary><a href="/techpivot/terraform-module-releaser/wiki/demo"><b>tf-modules/demo</b></a></summary>
-<ul>
-<li><a href="/techpivot/terraform-module-releaser/wiki/demo#usage">Usage</a></li>
-<li><a href="/techpivot/terraform-module-releaser/wiki/demo#attributes">Attributes</a></li>
-<li><a href="/techpivot/terraform-module-releaser/wiki/demo#changelog">Changelog</a>
-
-</li>
-</ul>
-</details>
-</li><li>
-<details>
 <summary><a href="/techpivot/terraform-module-releaser/wiki/s3-bucket-object"><b>tf-modules/s3-bucket-object</b></a></summary>
 <ul>
 <li><a href="/techpivot/terraform-module-releaser/wiki/s3-bucket-object#usage">Usage</a></li>
