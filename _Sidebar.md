@@ -1,6 +1,6 @@
 [Home](/techpivot/terraform-module-releaser/wiki/Home)
 
-## Terraform Modules222
+## Terraform Modules
 
 <ul><li>
 <details>
