@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_vpc_endpoint" {
-  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=tf-modules/vpc-endpoint/v1.0.2"
+  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=tf-modules/vpc-endpoint/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -66,14 +66,6 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
-
-## `v1.0.2` (2024-10-15)
-
-- [PR #21](https://github.com/techpivot/terraform-module-releaser/pull/21) - wip
-
-## `v1.0.1` (2024-10-15)
-
-- [PR #21](https://github.com/techpivot/terraform-module-releaser/pull/21) - wip
 
 ## `v1.0.0` (2024-10-15)
 
