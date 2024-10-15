@@ -16,13 +16,14 @@
     </details>
   </li>  <li>
     <details>
-      <summary>
-<a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint"><b>tf-modules/vpc-endpoint</b></a></summary>
+      <summary><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint"><b>tf-modules/vpc-endpoint</b></a></summary>
       <ul>
         <li><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint#usage">Usage</a></li>
         <li><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint#changelog">Changelog</a>
-          <ul>            <li><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint#v100-2024-10-15">v1.0.0 (2024-10-15)</a></li></ul>
+          <ul>
+            <li><a href="/techpivot/terraform-module-releaser/wiki/vpc-endpoint#v100-2024-10-15">v1.0.0 (2024-10-15)</a></li>
+          </ul>
         </li>
       </ul>
     </details>
