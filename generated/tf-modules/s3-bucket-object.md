@@ -79,3 +79,6 @@ No modules.
 
 # Changelog
 
+
+
+<h4 align="center"><sub align="middle">Powered by <img src="https://raw.githubusercontent.com/techpivot/terraform-module-releaser/refs/main/assets/github-mark.png" height="16" width="12" align="top" /> <a href="https://github/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></sub></h4>
