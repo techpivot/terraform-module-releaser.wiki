@@ -1,30 +1,20 @@
 # Usage
-
 To use this module in your Terraform, refer to the below module example:
-
-```hcl
-module "tf_modules_vpc_endpoint" {
-  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=tf-modules/vpc-endpoint/v1.0.0"
-
-  # See inputs below for additional required parameters
-}
-```
-
+```hclmodule "tf_modules_vpc_endpoint" {  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=null"
+  # See inputs below for additional required parameters}```
 # Attributes
-
-<!-- BEGIN_TF_DOCS -->
-## Requirements
+<!-- BEGIN_TF_DOCS -->## Requirements
 
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.47 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.46 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.47 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.46 |
 
 ## Modules
 
@@ -62,13 +52,5 @@ No modules.
 | <a name="output_endpoints"></a> [endpoints](#output\_endpoints) | Array containing the full resource object and attributes for all endpoints created |
 | <a name="output_security_group_arn"></a> [security\_group\_arn](#output\_security\_group\_arn) | Amazon Resource Name (ARN) of the security group |
 | <a name="output_security_group_id"></a> [security\_group\_id](#output\_security\_group\_id) | ID of the security group |
-
 <!-- END_TF_DOCS -->
-
 # Changelog
-
-## `v1.0.0` (2024-10-15)
-
-- [PR #21](https://github.com/techpivot/terraform-module-releaser/pull/21) - wip
-
-<h4 align="center"><sub align="middle">Powered by <img src="https://raw.githubusercontent.com/techpivot/terraform-module-releaser/refs/main/assets/github-mark.png" height="16" width="12" align="top" /> <a href="https://github/techpivot/terraform-module-releaser">techpivot/terraform-module-releaser</a></sub></h4>
