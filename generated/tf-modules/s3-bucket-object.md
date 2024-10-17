@@ -1,9 +1,19 @@
 # Usage
+
 To use this module in your Terraform, refer to the below module example:
-```hclmodule "tf_modules_s3_bucket_object" {  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=null"
-  # See inputs below for additional required parameters}```
+
+```hcl
+module "tf_modules_s3_bucket_object" {
+  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=null"
+
+  # See inputs below for additional required parameters
+}
+```
+
 # Attributes
-<!-- BEGIN_TF_DOCS -->## Requirements
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
 
 | Name | Version |
 |------|---------|
@@ -64,5 +74,8 @@ No modules.
 | <a name="output_s3_object_etag"></a> [s3\_object\_etag](#output\_s3\_object\_etag) | The ETag generated for the object (an MD5 sum of the object content). |
 | <a name="output_s3_object_id"></a> [s3\_object\_id](#output\_s3\_object\_id) | The key of S3 object |
 | <a name="output_s3_object_version_id"></a> [s3\_object\_version\_id](#output\_s3\_object\_version\_id) | A unique version ID value for the object, if bucket versioning is enabled. |
+
 <!-- END_TF_DOCS -->
+
 # Changelog
+

@@ -1,9 +1,19 @@
 # Usage
+
 To use this module in your Terraform, refer to the below module example:
-```hclmodule "tf_modules_vpc_endpoint" {  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=null"
-  # See inputs below for additional required parameters}```
+
+```hcl
+module "tf_modules_vpc_endpoint" {
+  source = "git::https://github.com/techpivot/terraform-module-releaser.git?ref=null"
+
+  # See inputs below for additional required parameters
+}
+```
+
 # Attributes
-<!-- BEGIN_TF_DOCS -->## Requirements
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
 
 | Name | Version |
 |------|---------|
@@ -52,5 +62,8 @@ No modules.
 | <a name="output_endpoints"></a> [endpoints](#output\_endpoints) | Array containing the full resource object and attributes for all endpoints created |
 | <a name="output_security_group_arn"></a> [security\_group\_arn](#output\_security\_group\_arn) | Amazon Resource Name (ARN) of the security group |
 | <a name="output_security_group_id"></a> [security\_group\_id](#output\_security\_group\_id) | ID of the security group |
+
 <!-- END_TF_DOCS -->
+
 # Changelog
+
