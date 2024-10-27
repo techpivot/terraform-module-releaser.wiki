@@ -17,7 +17,7 @@ usage and examples, refer to the documentation links provided in the table.
 
 ## Contributing
 If you would like to contribute to these modules or report issues, please visit the 
-[GitHub Repository]https://github.com/techpivot/terraform-module-releaser) for more information.
+[GitHub Repository](https://github.com/techpivot/terraform-module-releaser) for more information.
 
 ---
 
