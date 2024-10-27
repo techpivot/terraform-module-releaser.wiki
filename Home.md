@@ -6,6 +6,7 @@ providing an overview of their functionality and the latest versions.
 ## Current Terraform Modules
 
 | Module Name | Latest Version |
+| -- | -- |
 | [tf-modules/s3-bucket-object](/techpivot/terraform-module-releaser/wiki/tf‒modules∕s3‒bucket‒object) | null |
 | [tf-modules/vpc-endpoint](/techpivot/terraform-module-releaser/wiki/tf‒modules∕vpc‒endpoint) | null |
 
@@ -16,7 +17,7 @@ usage and examples, refer to the documentation links provided in the table.
 
 ## Contributing
 If you would like to contribute to these modules or report issues, please visit the 
-[GitHub Repository](link-to-repo) for more information.
+[GitHub Repository]https://github.com/techpivot/terraform-module-releaser) for more information.
 
 ---
 
