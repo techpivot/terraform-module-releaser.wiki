@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_s3_bucket_object" {
-  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=null"
+  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-s3-bucket-object-1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -79,3 +79,6 @@ No modules.
 
 # Changelog
 
+## `1.0.0` (2025-08-19)
+
+- :twisted_rightwards_arrows:**[PR #227](https://github.com/techpivot/terraform-module-releaser/pull/227)** - 183 semver pattern without v prefix

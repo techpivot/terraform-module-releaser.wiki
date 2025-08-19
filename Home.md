@@ -7,8 +7,11 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [tf-modules/s3-bucket-object](/techpivot/terraform-module-releaser/wiki/tf‒modules∕s3‒bucket‒object) | null |
-| [tf-modules/vpc-endpoint](/techpivot/terraform-module-releaser/wiki/tf‒modules∕vpc‒endpoint) | null |
+| [tf-modules-animal](/techpivot/terraform-module-releaser/wiki/tf‒modules‒animal) | 1.0.0 |
+| [tf-modules-kms](/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms) | 1.0.0 |
+| [tf-modules-s3-bucket-object](/techpivot/terraform-module-releaser/wiki/tf‒modules‒s3‒bucket‒object) | 1.0.0 |
+| [tf-modules-vpc-endpoint](/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint) | 1.0.0 |
+| [tf-modules-zoo](/techpivot/terraform-module-releaser/wiki/tf‒modules‒zoo) | 1.0.0 |
 
 ## How to Use
 
