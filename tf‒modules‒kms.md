@@ -7,8 +7,12 @@ module "tf_modules_kms" {
   source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-kms-1.0.0"
 
   # See inputs below for additional required parameters
+  latest_tag_version_number = 1.0.0
+  latest_tag = tf-modules-kms-1.0.0
+  module_name = tf-modules-kms
+  module_source = ssh://git@github.com/techpivot/terraform-module-releaser.git
+  module_name_terraform = tf_modules_kms
 }
-```
 
 # Attributes
 
@@ -44,6 +48,6 @@ No outputs.
 
 # Changelog
 
-## `1.0.0` (2025-08-19)
+## `1.0.0` (2025-08-21)
 
-- :twisted_rightwards_arrows:**[PR #227](https://github.com/techpivot/terraform-module-releaser/pull/227)** - 183 semver pattern without v prefix
+- :twisted_rightwards_arrows:**[PR #227](https://github.com/techpivot/terraform-module-releaser/pull/227)** - major: Add support for `tag-directory-separator` and `use-version-prefix` inputs, with workflow, config, and mock/test improvements
