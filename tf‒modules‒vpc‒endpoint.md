@@ -4,13 +4,13 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_vpc_endpoint" {
-  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-1.0.0"
+  source = "git::git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-1.0.0"
 
   # See inputs below for additional required parameters
   latest_tag_version_number = 1.0.0
   latest_tag = tf-modules-vpc-endpoint-1.0.0
   module_name = tf-modules-vpc-endpoint
-  module_source = ssh://git@github.com/techpivot/terraform-module-releaser.git
+  module_source = git::ssh://git@github.com/techpivot/terraform-module-releaser.git
   module_name_terraform = tf_modules_vpc_endpoint
 }
 
