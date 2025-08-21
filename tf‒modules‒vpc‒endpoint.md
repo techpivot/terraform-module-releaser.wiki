@@ -4,11 +4,11 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_vpc_endpoint" {
-  source = "git::git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-1.0.0"
+  source = "git::git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-1.0.1"
 
   # See inputs below for additional required parameters
-  latest_tag_version_number = 1.0.0
-  latest_tag = tf-modules-vpc-endpoint-1.0.0
+  latest_tag_version_number = 1.0.1
+  latest_tag = tf-modules-vpc-endpoint-1.0.1
   module_name = tf-modules-vpc-endpoint
   module_source = git::ssh://git@github.com/techpivot/terraform-module-releaser.git
   module_name_terraform = tf_modules_vpc_endpoint
@@ -70,6 +70,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `1.0.1` (2025-08-21)
+
+- :twisted_rightwards_arrows:**[PR #227](https://github.com/techpivot/terraform-module-releaser/pull/227)** - major: Add support for `tag-directory-separator` and `use-version-prefix` inputs, with workflow, config, and mock/test improvements
+- squash
 
 ## `1.0.0` (2025-08-21)
 
