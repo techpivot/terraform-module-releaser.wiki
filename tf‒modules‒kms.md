@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_kms" {
-  source = "git::git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-kms-1.0.0"
+  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-kms-1.0.0"
 
   # See inputs below for additional required parameters
   latest_tag_version_number = 1.0.0
