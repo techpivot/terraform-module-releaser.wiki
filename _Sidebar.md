@@ -11,6 +11,7 @@
         <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms#changelog">Changelog</a>
           <ul>
+               <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms#v200-2026-02-17">v2.0.0 (2026-02-17)</a></li>
                <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms#v100-2026-02-17">v1.0.0 (2026-02-17)</a></li>
           </ul>
         </li>
@@ -25,6 +26,7 @@
         <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint#attributes">Attributes</a></li>
         <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint#changelog">Changelog</a>
           <ul>
+               <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint#v101-2026-02-17">v1.0.1 (2026-02-17)</a></li>
                <li><a href="/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint#v100-2026-02-17">v1.0.0 (2026-02-17)</a></li>
           </ul>
         </li>

@@ -7,8 +7,8 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [tf-modules-kms](/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms) | v1.0.0 |
-| [tf-modules-vpc-endpoint](/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint) | v1.0.0 |
+| [tf-modules-kms](/techpivot/terraform-module-releaser/wiki/tf‒modules‒kms) | v2.0.0 |
+| [tf-modules-vpc-endpoint](/techpivot/terraform-module-releaser/wiki/tf‒modules‒vpc‒endpoint) | v1.0.1 |
 
 ## How to Use
 
