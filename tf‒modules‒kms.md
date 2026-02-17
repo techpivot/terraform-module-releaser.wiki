@@ -4,15 +4,11 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_kms" {
-  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-kms-1.0.0"
+  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-kms-v1.0.0"
 
   # See inputs below for additional required parameters
-  latest_tag_version_number = 1.0.0
-  latest_tag = tf-modules-kms-1.0.0
-  module_name = tf-modules-kms
-  module_source = git::ssh://git@github.com/techpivot/terraform-module-releaser.git
-  module_name_terraform = tf_modules_kms
 }
+```
 
 # Attributes
 
@@ -48,6 +44,6 @@ No outputs.
 
 # Changelog
 
-## `1.0.0` (2025-08-21)
+## `v1.0.0` (2026-02-17)
 
-- :twisted_rightwards_arrows:**[PR #227](https://github.com/techpivot/terraform-module-releaser/pull/227)** - major: Add support for `tag-directory-separator` and `use-version-prefix` inputs, with workflow, config, and mock/test improvements
+- :twisted_rightwards_arrows:**[PR #378](https://github.com/techpivot/terraform-module-releaser/pull/378)** - feat: implement semantic versioning modes and conventional commits support
