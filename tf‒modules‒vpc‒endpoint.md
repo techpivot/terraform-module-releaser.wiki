@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "tf_modules_vpc_endpoint" {
-  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-v1.0.1"
+  source = "git::ssh://git@github.com/techpivot/terraform-module-releaser.git?ref=tf-modules-vpc-endpoint-v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -67,11 +67,6 @@ No modules.
 
 # Changelog
 
-## `v1.0.1` (2026-02-17)
+## `v1.0.0` (2026-04-06)
 
-- :twisted_rightwards_arrows:**[PR #378](https://github.com/techpivot/terraform-module-releaser/pull/378)** - feat: implement semantic versioning modes and conventional commits support
-- fix: noop
-
-## `v1.0.0` (2026-02-17)
-
-- :twisted_rightwards_arrows:**[PR #378](https://github.com/techpivot/terraform-module-releaser/pull/378)** - feat: implement semantic versioning modes and conventional commits support
+- :twisted_rightwards_arrows:**[PR #427](https://github.com/techpivot/terraform-module-releaser/pull/427)** - feat: add `pre-release` config input for GitHub releases
